@@ -1,0 +1,11 @@
+{
+    "name": "yablokitale",
+    "display_name": "YablokiTale RPG Engine",
+    "version": "1.0.0",
+    "description": "2D RPG Maker in Undertale style for SillyTavern.",
+    "author": "Antigravity",
+    "js": "index.js",
+    "css": "style.css",
+    "license": "MIT",
+    "require": ["sillyimages"]
+}
